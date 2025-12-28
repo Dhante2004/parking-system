@@ -1,0 +1,7 @@
+{
+  "name": "ParKING System",
+  "description": "A comprehensive smart parking management solution featuring a mobile user interface and an administrative dashboard for real-time slot tracking, payments, and analytics.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
